@@ -8,6 +8,9 @@
 Building scalable web & mobile apps, high-throughput backend systems, and AI/RAG pipelines.
 
 <p align="left">
+  <a href="https://jayadeepreddypeddireddy.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-FF4D6D?style=flat&logo=githubpages&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/peddireddy-jayadeep-reddy-a3014124b">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
