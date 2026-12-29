@@ -55,11 +55,6 @@ Building scalable web & mobile apps, high-throughput backend systems, and AI/RAG
   <img src="https://streak-stats.demolab.com?user=JAYADEEPREDDYPEDDIREDDY&theme=dark&hide_border=false&background=0D1117&border=30363D&ring=FF4D6D&fire=FF4D6D&currStreakLabel=FF4D6D&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" height="175" />
 </p>
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=JAYADEEPREDDYPEDDIREDDY&show_icons=true&theme=dark&bg_color=0D1117&border_color=30363D&title_color=FF4D6D&icon_color=FF4D6D&text_color=C9D1D9" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JAYADEEPREDDYPEDDIREDDY&layout=compact&theme=dark&bg_color=0D1117&border_color=30363D&title_color=FF4D6D&text_color=C9D1D9" alt="Top Languages" height="165" />
-</p>
-
 ---
 
 ### 🚀 Featured Projects
